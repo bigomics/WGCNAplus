@@ -410,7 +410,7 @@ computeModules <- function(datExpr,
                            TOM = NULL,
                            TOMType = "signed",
                            calcMethod = "fast",
-                           lowrank = 20,
+                           lowrank = 40,
                            clustMethod = "average",
                            cutMethod = "hybrid", ## hybrid, tree, static
                            deepSplit = 2,
@@ -584,7 +584,7 @@ computeModules <- function(datExpr,
 #' @return TOM similarity matrix.
 #' @keywords internal
 #' @export
-fastTOMsimilarity <- function(A, tomtype = "signed", lowrank = 20) {
+fastTOMsimilarity <- function(A, tomtype = "signed", lowrank = 40) {
 
   # https://stackoverflow.com/questions/56574729
   # Given square symmetric adjacency matrix A, its possible to
